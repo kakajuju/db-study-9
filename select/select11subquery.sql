@@ -234,7 +234,7 @@ select * from dept2;
 -- join
 select e.name, e.deptno, d.dname
 from emp2 e, dept2 d
-where e.deptno = d.deptno;
+where e.deptno = d.dcode;
 
 -- Subquery
 select e.name, e.deptno, (select dname
